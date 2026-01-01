@@ -53,7 +53,7 @@ The application focuses on **user experience, secure authentication, and AI inte
 
 ---
 
-## 📂 Project Structure (Simplified)
+## 📂 Project Structure 
 
 src/
 ├── components/
