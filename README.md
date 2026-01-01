@@ -1,12 +1,102 @@
-# React + Vite
+# 🌍 AI Trip Planner
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+AI Trip Planner is a web-based application that helps users generate **personalized, day-wise travel itineraries** using Artificial Intelligence.  
+The application focuses on **user experience, secure authentication, and AI integration** to simplify travel planning.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## Expanding the ESLint configuration
+- 🔐 **Google Authentication** using Firebase
+- 🤖 **AI-generated travel itineraries** based on user preferences
+- 📍 **Destination autocomplete** for faster and accurate input
+- 🧭 **Personalized trip planning** (budget, duration, travel type)
+- 🔄 **Regenerate trip** without re-entering inputs
+- 📄 **Download itinerary as PDF**
+- 💾 **Save trip locally**
+- 🚫 **Restricted access** – users must sign in before planning a trip
+- 🎨 **Responsive and modern UI** built with Tailwind CSS
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+- React (Vite)
+- Tailwind CSS
+- React Router
+- JavaScript (ES6+)
+
+### Authentication
+- Firebase Google Authentication
+
+### AI Integration
+- Large Language Models (LLMs) via **OpenRouter API**
+
+---
+
+## 🧠 How It Works
+
+1. User logs in using Google Authentication.
+2. User enters trip preferences such as destination, number of days, budget, and travel type.
+3. The input data is converted into a structured prompt.
+4. The prompt is sent to an AI model via OpenRouter API.
+5. AI generates a personalized, day-wise itinerary.
+6. The itinerary is displayed in a clean UI with options to regenerate, save, or download as PDF.
+
+---
+
+## 🔒 Access Control
+
+- Users must be logged in to access the **Create Trip** page.
+- If a user clicks **Start Planning Your Journey** without logging in, a message prompts them to sign in first.
+
+---
+
+## 📂 Project Structure (Simplified)
+
+src/
+├── components/
+│ └── ui/
+│ └── custom/
+│ └── Hero.jsx
+├── create-trip/
+│ └── index.jsx
+├── services/
+│ └── auth.js
+├── firebase.js
+├── App.jsx
+├── main.jsx
+
+---
+
+## 🧪 Future Enhancements
+
+- 📊 My Trips dashboard
+- ☁️ Permanent trip storage using Firebase Firestore
+- 🗺️ Map integration for routes and places
+- 📱 Improved mobile UI
+- 🔗 Shareable trip links
+
+---
+
+## 🧑‍💻 Learning Outcomes
+
+- React component-based architecture
+- Firebase authentication and auth state management
+- Conditional rendering and protected user flows
+- AI API integration and prompt design
+- UI/UX optimization for real-world applications
+
+---
+
+## 📌 Disclaimer
+
+This project focuses on **frontend development and AI integration**.  
+Backend services are used only for secure API handling where required.
+
+---
+
+## 📜 License
+
+This project is for educational and learning purposes.
